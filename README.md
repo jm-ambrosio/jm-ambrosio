@@ -10,9 +10,9 @@ Estudo Ciência da Computação no Rio de Janeiro e programo em C, Python e COBO
 
 ### Projetos
 
-- [PetCare](https://github.com/jmambrosio/PSW-PetCare) — projeto em grupo da faculdade, site de petshop feito com React, Node.js, Express e MongoDB.
-- [printf-em-c](https://github.com/jmambrosio/printf-em-c) — reimplementação em C da função printf.
-- [biblioteca-c](https://github.com/jmambrosio/biblioteca-c) — biblioteca própria em C com funções de strings, memória e saída.
+- [PetCare](https://github.com/jm-ambrosio/PSW-PetCare) — projeto em grupo da faculdade, site de petshop feito com React, Node.js, Express e MongoDB.
+- [printf-em-c](https://github.com/jm-ambrosio/printf-em-c) — reimplementação em C da função printf.
+- [biblioteca-c](https://github.com/jm-ambrosio/biblioteca-c) — biblioteca própria em C com funções de strings, memória e saída.
 
 ### Contato
 
