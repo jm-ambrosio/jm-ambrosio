@@ -1,16 +1,17 @@
-## Hi there 👋
+## João Matheus
 
-<!--
-**jmambrosio/jmambrosio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudo Ciência da Computação no Rio de Janeiro e programo em C, Python e COBOL. Gosto de aprender construindo projetos e testando ideias na prática.
 
-Here are some ideas to get you started:
+### Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Linguagens | Ferramentas |
+| --- | --- |
+| C, Python, COBOL, SQL | Linux, Git |
+
+### Projetos
+
+Aqui vou colocando projetos da faculdade e alguns estudos pessoais. Ainda estou organizando os repositórios.
+
+### Contato
+
+jms_1998@hotmail.com
