@@ -10,7 +10,7 @@ Estudo Ciência da Computação no Rio de Janeiro e programo em C, Python e COBO
 
 ### Projetos
 
-- [PetCare](https://github.com/Grinnfi/PSW-PetCare) — projeto em grupo da faculdade, site de petshop feito com React, Node.js, Express e MongoDB.
+- [PetCare](https://github.com/jmambrosio/PSW-PetCare) — projeto em grupo da faculdade, site de petshop feito com React, Node.js, Express e MongoDB.
 
 Aqui também vou colocando outros projetos da faculdade e alguns estudos pessoais. Ainda estou organizando os repositórios.
 
